@@ -1,0 +1,9 @@
+# Power BI temporary/cache files
+*.tmp
+*.bak
+~$*
+
+# Python / OS noise
+__pycache__/
+.DS_Store
+Thumbs.db
